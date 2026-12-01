@@ -1,0 +1,8 @@
+/.venv
+/tmp/
+/runs/
+/checkpoints/
+/outputs/*
+!/outputs/fusionmae_architecture.png
+/inventory/scan.log
+__pycache__/
