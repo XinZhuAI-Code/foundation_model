@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fusionmae-tokafm"
+version = "2.4.4"
+description = "TokaFM multi-device masked autoencoder pretraining"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.7", "numpy>=1.23"]
+
+[project.optional-dependencies]
+monitor = ["swanlab>=0.6"]
+
+[project.scripts]
+tokafm-train = "tokafm.train:main"
+tokafm-predict = "tokafm.predict:main"
+
+[tool.setuptools]
+packages = ["tokafm"]
